@@ -1,0 +1,365 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		2F0A10012C00000100A00001 /* PasteMVPApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2F0A20012C00000100A00001 /* PasteMVPApp.swift */; };
+		2F0A10022C00000100A00001 /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2F0A20022C00000100A00001 /* AppDelegate.swift */; };
+		2F0A10032C00000100A00001 /* ClipboardItem.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2F0A20032C00000100A00001 /* ClipboardItem.swift */; };
+		2F0A10042C00000100A00001 /* ClipboardStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2F0A20042C00000100A00001 /* ClipboardStore.swift */; };
+		2F0A10052C00000100A00001 /* ClipboardMonitor.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2F0A20052C00000100A00001 /* ClipboardMonitor.swift */; };
+		2F0A10062C00000100A00001 /* HotKeyManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2F0A20062C00000100A00001 /* HotKeyManager.swift */; };
+		2F0A10072C00000100A00001 /* HistoryPanelController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2F0A20072C00000100A00001 /* HistoryPanelController.swift */; };
+		2F0A10082C00000100A00001 /* ClipboardHistoryView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2F0A20082C00000100A00001 /* ClipboardHistoryView.swift */; };
+		2F0A10092C00000100A00001 /* ImageStorage.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2F0A20092C00000100A00001 /* ImageStorage.swift */; };
+		2F0A100A2C00000100A00001 /* Hashing.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2F0A200A2C00000100A00001 /* Hashing.swift */; };
+		2F0A100B2C00000100A00001 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 2F0A200C2C00000100A00001 /* Assets.xcassets */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		2F0A00012C00000100A00001 /* PasteMVP.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = PasteMVP.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		2F0A20012C00000100A00001 /* PasteMVPApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PasteMVPApp.swift; sourceTree = "<group>"; };
+		2F0A20022C00000100A00001 /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
+		2F0A20032C00000100A00001 /* ClipboardItem.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ClipboardItem.swift; sourceTree = "<group>"; };
+		2F0A20042C00000100A00001 /* ClipboardStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ClipboardStore.swift; sourceTree = "<group>"; };
+		2F0A20052C00000100A00001 /* ClipboardMonitor.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ClipboardMonitor.swift; sourceTree = "<group>"; };
+		2F0A20062C00000100A00001 /* HotKeyManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HotKeyManager.swift; sourceTree = "<group>"; };
+		2F0A20072C00000100A00001 /* HistoryPanelController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HistoryPanelController.swift; sourceTree = "<group>"; };
+		2F0A20082C00000100A00001 /* ClipboardHistoryView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ClipboardHistoryView.swift; sourceTree = "<group>"; };
+		2F0A20092C00000100A00001 /* ImageStorage.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ImageStorage.swift; sourceTree = "<group>"; };
+		2F0A200A2C00000100A00001 /* Hashing.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Hashing.swift; sourceTree = "<group>"; };
+		2F0A200B2C00000100A00001 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		2F0A200C2C00000100A00001 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		2F0A30012C00000100A00001 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		2F0A40012C00000100A00001 = {
+			isa = PBXGroup;
+			children = (
+				2F0A40022C00000100A00001 /* PasteMVP */,
+				2F0A40032C00000100A00001 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		2F0A40022C00000100A00001 /* PasteMVP */ = {
+			isa = PBXGroup;
+			children = (
+				2F0A40042C00000100A00001 /* Sources */,
+				2F0A40052C00000100A00001 /* Resources */,
+			);
+			path = PasteMVP;
+			sourceTree = "<group>";
+		};
+		2F0A40032C00000100A00001 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				2F0A00012C00000100A00001 /* PasteMVP.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		2F0A40042C00000100A00001 /* Sources */ = {
+			isa = PBXGroup;
+			children = (
+				2F0A20012C00000100A00001 /* PasteMVPApp.swift */,
+				2F0A20022C00000100A00001 /* AppDelegate.swift */,
+				2F0A20032C00000100A00001 /* ClipboardItem.swift */,
+				2F0A20042C00000100A00001 /* ClipboardStore.swift */,
+				2F0A20052C00000100A00001 /* ClipboardMonitor.swift */,
+				2F0A20062C00000100A00001 /* HotKeyManager.swift */,
+				2F0A20072C00000100A00001 /* HistoryPanelController.swift */,
+				2F0A20082C00000100A00001 /* ClipboardHistoryView.swift */,
+				2F0A20092C00000100A00001 /* ImageStorage.swift */,
+				2F0A200A2C00000100A00001 /* Hashing.swift */,
+			);
+			path = Sources;
+			sourceTree = "<group>";
+		};
+		2F0A40052C00000100A00001 /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				2F0A200B2C00000100A00001 /* Info.plist */,
+				2F0A200C2C00000100A00001 /* Assets.xcassets */,
+			);
+			path = Resources;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		2F0A50012C00000100A00001 /* PasteMVP */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 2F0A90022C00000100A00001 /* Build configuration list for PBXNativeTarget "PasteMVP" */;
+			buildPhases = (
+				2F0A60012C00000100A00001 /* Sources */,
+				2F0A30012C00000100A00001 /* Frameworks */,
+				2F0A60022C00000100A00001 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = PasteMVP;
+			productName = PasteMVP;
+			productReference = 2F0A00012C00000100A00001 /* PasteMVP.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		2F0A70012C00000100A00001 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1600;
+				LastUpgradeCheck = 1600;
+				TargetAttributes = {
+					2F0A50012C00000100A00001 = {
+						CreatedOnToolsVersion = 16.0;
+					};
+				};
+			};
+			buildConfigurationList = 2F0A90012C00000100A00001 /* Build configuration list for PBXProject "PasteMVP" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 2F0A40012C00000100A00001;
+			productRefGroup = 2F0A40032C00000100A00001 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				2F0A50012C00000100A00001 /* PasteMVP */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		2F0A60022C00000100A00001 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				2F0A100B2C00000100A00001 /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		2F0A60012C00000100A00001 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				2F0A10012C00000100A00001 /* PasteMVPApp.swift in Sources */,
+				2F0A10022C00000100A00001 /* AppDelegate.swift in Sources */,
+				2F0A10032C00000100A00001 /* ClipboardItem.swift in Sources */,
+				2F0A10042C00000100A00001 /* ClipboardStore.swift in Sources */,
+				2F0A10052C00000100A00001 /* ClipboardMonitor.swift in Sources */,
+				2F0A10062C00000100A00001 /* HotKeyManager.swift in Sources */,
+				2F0A10072C00000100A00001 /* HistoryPanelController.swift in Sources */,
+				2F0A10082C00000100A00001 /* ClipboardHistoryView.swift in Sources */,
+				2F0A10092C00000100A00001 /* ImageStorage.swift in Sources */,
+				2F0A100A2C00000100A00001 /* Hashing.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		2F0A80012C00000100A00001 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = macosx;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		2F0A80022C00000100A00001 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = macosx;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+			};
+			name = Release;
+		};
+		2F0A80032C00000100A00001 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_STYLE = Automatic;
+				COMBINE_HIDPI_IMAGES = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = PasteMVP/Resources/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.local.PasteMVP;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		2F0A80042C00000100A00001 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_STYLE = Automatic;
+				COMBINE_HIDPI_IMAGES = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = PasteMVP/Resources/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.local.PasteMVP;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		2F0A90012C00000100A00001 /* Build configuration list for PBXProject "PasteMVP" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				2F0A80012C00000100A00001 /* Debug */,
+				2F0A80022C00000100A00001 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		2F0A90022C00000100A00001 /* Build configuration list for PBXNativeTarget "PasteMVP" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				2F0A80032C00000100A00001 /* Debug */,
+				2F0A80042C00000100A00001 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 2F0A70012C00000100A00001 /* Project object */;
+}
