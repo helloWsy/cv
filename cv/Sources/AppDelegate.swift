@@ -55,14 +55,14 @@ final class AppDelegate: NSObject, NSApplicationDelegate {
 
     private func configureStatusItem() {
         let statusItem = NSStatusBar.system.statusItem(withLength: NSStatusItem.variableLength)
-        statusItem.button?.title = "Paste"
+        statusItem.button?.title = "cv"
         statusItem.button?.imagePosition = .imageLeading
 
         let menu = NSMenu()
         menu.addItem(NSMenuItem(title: "Open History", action: #selector(openHistory), keyEquivalent: ""))
         menu.addItem(NSMenuItem(title: "Clear History", action: #selector(clearHistory), keyEquivalent: ""))
         menu.addItem(.separator())
-        menu.addItem(NSMenuItem(title: "Quit PasteMVP", action: #selector(quit), keyEquivalent: "q"))
+        menu.addItem(NSMenuItem(title: "Quit cv", action: #selector(quit), keyEquivalent: "q"))
         menu.items.forEach { $0.target = self }
         statusItem.menu = menu
 
@@ -83,7 +83,7 @@ final class AppDelegate: NSObject, NSApplicationDelegate {
 
     private func showStartupError(_ error: Error) {
         let alert = NSAlert()
-        alert.messageText = "PasteMVP could not start"
+        alert.messageText = "cv could not start"
         alert.informativeText = error.localizedDescription
         alert.alertStyle = .critical
         alert.runModal()

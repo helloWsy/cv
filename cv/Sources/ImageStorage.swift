@@ -13,7 +13,7 @@ final class ImageStorage {
             appropriateFor: nil,
             create: true
         )
-        let appDirectory = baseDirectory.appendingPathComponent("PasteMVP", isDirectory: true)
+        let appDirectory = baseDirectory.appendingPathComponent("cv", isDirectory: true)
         imageDirectory = appDirectory.appendingPathComponent("Images", isDirectory: true)
         try fileManager.createDirectory(at: imageDirectory, withIntermediateDirectories: true)
     }

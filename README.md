@@ -1,6 +1,6 @@
-# PasteMVP
+# cv
 
-PasteMVP is a native macOS 14+ SwiftUI clipboard history MVP inspired by Paste.
+cv is a native macOS 14+ SwiftUI clipboard history app inspired by Paste.
 
 ## Features
 
@@ -20,8 +20,8 @@ PasteMVP is a native macOS 14+ SwiftUI clipboard history MVP inspired by Paste.
 
 ```sh
 DEVELOPER_DIR=/Applications/Xcode.app/Contents/Developer \
-  xcodebuild -project PasteMVP.xcodeproj \
-  -scheme PasteMVP \
+  xcodebuild -project cv.xcodeproj \
+  -scheme cv \
   -configuration Debug \
   -derivedDataPath .build/DerivedData \
   build
@@ -30,5 +30,5 @@ DEVELOPER_DIR=/Applications/Xcode.app/Contents/Developer \
 The debug app is written to:
 
 ```txt
-.build/DerivedData/Build/Products/Debug/PasteMVP.app
+.build/DerivedData/Build/Products/Debug/cv.app
 ```

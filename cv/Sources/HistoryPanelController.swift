@@ -8,6 +8,8 @@ final class HistoryPanelController {
     private let onBeforeShow: () -> Void
     private let onSelect: (ClipboardItem) -> Void
     private let onDelete: (ClipboardItem) -> Void
+    private let panelHeight: CGFloat = 292
+    private let slideDuration: TimeInterval = 0.22
     private lazy var panel: NSPanel = makePanel()
 
     init(
@@ -31,16 +33,55 @@ final class HistoryPanelController {
     }
 
     func show() {
-        positionPanel()
         onBeforeShow()
         store.fetchItems()
-        presentationState.prepareForOpen()
         NSApp.activate(ignoringOtherApps: true)
+
+        guard let visibleFrame = panelFrame() else {
+            panel.makeKeyAndOrderFront(nil)
+            restoreDefaultSelection()
+            return
+        }
+
+        var hiddenFrame = visibleFrame
+        hiddenFrame.origin.y -= visibleFrame.height
+        panel.setFrame(hiddenFrame, display: false)
         panel.makeKeyAndOrderFront(nil)
+        restoreDefaultSelection()
+
+        NSAnimationContext.runAnimationGroup { context in
+            context.duration = slideDuration
+            context.timingFunction = CAMediaTimingFunction(name: .easeOut)
+            panel.animator().setFrame(visibleFrame, display: true)
+        }
+    }
+
+    private func restoreDefaultSelection() {
+        DispatchQueue.main.async { [weak self] in
+            guard let self else {
+                return
+            }
+            self.panel.makeFirstResponder(nil)
+            self.presentationState.prepareForOpen()
+        }
     }
 
     func close() {
-        panel.orderOut(nil)
+        guard panel.isVisible else {
+            return
+        }
+
+        var hiddenFrame = panel.frame
+        hiddenFrame.origin.y -= hiddenFrame.height
+        NSAnimationContext.runAnimationGroup { context in
+            context.duration = slideDuration
+            context.timingFunction = CAMediaTimingFunction(name: .easeIn)
+            panel.animator().setFrame(hiddenFrame, display: true)
+        } completionHandler: { [weak self] in
+            Task { @MainActor in
+                self?.panel.orderOut(nil)
+            }
+        }
     }
 
     private func makePanel() -> NSPanel {
@@ -72,27 +113,28 @@ final class HistoryPanelController {
         panel.isReleasedWhenClosed = false
         panel.backgroundColor = .clear
         panel.isOpaque = false
-        panel.hasShadow = true
+        panel.hasShadow = false
         panel.contentView = NSHostingView(rootView: contentView)
         return panel
     }
 
-    private func positionPanel() {
+    private func panelFrame() -> NSRect? {
         let mouseLocation = NSEvent.mouseLocation
         let targetScreen = NSScreen.screens.first { NSMouseInRect(mouseLocation, $0.frame, false) }
             ?? NSScreen.main
             ?? NSScreen.screens.first
 
         guard let screen = targetScreen else {
-            return
+            return nil
         }
 
-        let visibleFrame = screen.visibleFrame
-        let width = min(1080, max(720, visibleFrame.width - 96))
-        let height: CGFloat = 292
-        let x = visibleFrame.midX - width / 2
-        let y = visibleFrame.minY + 34
-        panel.setFrame(NSRect(x: x, y: y, width: width, height: height), display: true)
+        let screenFrame = screen.frame
+        return NSRect(
+            x: screenFrame.minX,
+            y: screenFrame.minY,
+            width: screenFrame.width,
+            height: panelHeight
+        )
     }
 }
 

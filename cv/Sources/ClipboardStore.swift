@@ -5,18 +5,20 @@ import SwiftData
 @MainActor
 final class ClipboardStore: ObservableObject {
     @Published private(set) var items: [ClipboardItem] = []
+    @Published private(set) var tags: [ClipboardTag] = []
 
     let container: ModelContainer
     let context: ModelContext
     let imageStorage: ImageStorage
 
     init() throws {
-        let schema = Schema([ClipboardItem.self])
+        let schema = Schema([ClipboardItem.self, ClipboardTag.self])
         let configuration = ModelConfiguration(schema: schema, isStoredInMemoryOnly: false)
         container = try ModelContainer(for: schema, configurations: [configuration])
         context = ModelContext(container)
         imageStorage = try ImageStorage()
         fetchItems()
+        fetchTags()
     }
 
     func fetchItems() {
@@ -24,6 +26,39 @@ final class ClipboardStore: ObservableObject {
             sortBy: [SortDescriptor(\.createdAt, order: .reverse)]
         )
         items = (try? context.fetch(descriptor)) ?? []
+    }
+
+    func fetchTags() {
+        let descriptor = FetchDescriptor<ClipboardTag>(
+            sortBy: [SortDescriptor(\.createdAt, order: .forward)]
+        )
+        tags = (try? context.fetch(descriptor)) ?? []
+    }
+
+    @discardableResult
+    func addTag(name: String, colorHex: String) -> ClipboardTag? {
+        let trimmedName = name.trimmingCharacters(in: .whitespacesAndNewlines)
+        guard !trimmedName.isEmpty else {
+            return nil
+        }
+
+        if let existingTag = tags.first(where: {
+            $0.name.compare(trimmedName, options: [.caseInsensitive, .diacriticInsensitive]) == .orderedSame
+        }) {
+            existingTag.colorHex = colorHex
+            saveAndRefresh()
+            return existingTag
+        }
+
+        let tag = ClipboardTag(name: String(trimmedName.prefix(24)), colorHex: colorHex)
+        context.insert(tag)
+        saveAndRefresh()
+        return tag
+    }
+
+    func setTag(_ tag: ClipboardTag?, for item: ClipboardItem) {
+        item.customTagID = tag?.id
+        saveAndRefresh()
     }
 
     func addText(_ text: String) {
@@ -77,7 +112,7 @@ final class ClipboardStore: ObservableObject {
             context.insert(item)
             saveAndRefresh()
         } catch {
-            NSLog("PasteMVP failed to persist copied image: \(error.localizedDescription)")
+            NSLog("cv failed to persist copied image: \(error.localizedDescription)")
         }
     }
 
@@ -136,9 +171,10 @@ final class ClipboardStore: ObservableObject {
         do {
             try context.save()
         } catch {
-            NSLog("PasteMVP failed to save clipboard history: \(error.localizedDescription)")
+            NSLog("cv failed to save clipboard history: \(error.localizedDescription)")
         }
         fetchItems()
+        fetchTags()
     }
 
     private func existingItem(withHash hash: String) -> ClipboardItem? {

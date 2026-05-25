@@ -1,7 +1,7 @@
 import SwiftUI
 
 @main
-struct PasteMVPApp: App {
+struct CVApp: App {
     @NSApplicationDelegateAdaptor(AppDelegate.self) private var appDelegate
 
     var body: some Scene {

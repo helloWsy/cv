@@ -7,7 +7,7 @@
 	objects = {
 
 /* Begin PBXBuildFile section */
-		2F0A10012C00000100A00001 /* PasteMVPApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2F0A20012C00000100A00001 /* PasteMVPApp.swift */; };
+		2F0A10012C00000100A00001 /* CVApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2F0A20012C00000100A00001 /* CVApp.swift */; };
 		2F0A10022C00000100A00001 /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2F0A20022C00000100A00001 /* AppDelegate.swift */; };
 		2F0A10032C00000100A00001 /* ClipboardItem.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2F0A20032C00000100A00001 /* ClipboardItem.swift */; };
 		2F0A10042C00000100A00001 /* ClipboardStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2F0A20042C00000100A00001 /* ClipboardStore.swift */; };
@@ -21,8 +21,8 @@
 /* End PBXBuildFile section */
 
 /* Begin PBXFileReference section */
-		2F0A00012C00000100A00001 /* PasteMVP.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = PasteMVP.app; sourceTree = BUILT_PRODUCTS_DIR; };
-		2F0A20012C00000100A00001 /* PasteMVPApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PasteMVPApp.swift; sourceTree = "<group>"; };
+		2F0A00012C00000100A00001 /* cv.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = cv.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		2F0A20012C00000100A00001 /* CVApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CVApp.swift; sourceTree = "<group>"; };
 		2F0A20022C00000100A00001 /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
 		2F0A20032C00000100A00001 /* ClipboardItem.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ClipboardItem.swift; sourceTree = "<group>"; };
 		2F0A20042C00000100A00001 /* ClipboardStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ClipboardStore.swift; sourceTree = "<group>"; };
@@ -50,24 +50,24 @@
 		2F0A40012C00000100A00001 = {
 			isa = PBXGroup;
 			children = (
-				2F0A40022C00000100A00001 /* PasteMVP */,
+				2F0A40022C00000100A00001 /* cv */,
 				2F0A40032C00000100A00001 /* Products */,
 			);
 			sourceTree = "<group>";
 		};
-		2F0A40022C00000100A00001 /* PasteMVP */ = {
+		2F0A40022C00000100A00001 /* cv */ = {
 			isa = PBXGroup;
 			children = (
 				2F0A40042C00000100A00001 /* Sources */,
 				2F0A40052C00000100A00001 /* Resources */,
 			);
-			path = PasteMVP;
+			path = cv;
 			sourceTree = "<group>";
 		};
 		2F0A40032C00000100A00001 /* Products */ = {
 			isa = PBXGroup;
 			children = (
-				2F0A00012C00000100A00001 /* PasteMVP.app */,
+				2F0A00012C00000100A00001 /* cv.app */,
 			);
 			name = Products;
 			sourceTree = "<group>";
@@ -75,7 +75,7 @@
 		2F0A40042C00000100A00001 /* Sources */ = {
 			isa = PBXGroup;
 			children = (
-				2F0A20012C00000100A00001 /* PasteMVPApp.swift */,
+				2F0A20012C00000100A00001 /* CVApp.swift */,
 				2F0A20022C00000100A00001 /* AppDelegate.swift */,
 				2F0A20032C00000100A00001 /* ClipboardItem.swift */,
 				2F0A20042C00000100A00001 /* ClipboardStore.swift */,
@@ -101,9 +101,9 @@
 /* End PBXGroup section */
 
 /* Begin PBXNativeTarget section */
-		2F0A50012C00000100A00001 /* PasteMVP */ = {
+		2F0A50012C00000100A00001 /* cv */ = {
 			isa = PBXNativeTarget;
-			buildConfigurationList = 2F0A90022C00000100A00001 /* Build configuration list for PBXNativeTarget "PasteMVP" */;
+			buildConfigurationList = 2F0A90022C00000100A00001 /* Build configuration list for PBXNativeTarget "cv" */;
 			buildPhases = (
 				2F0A60012C00000100A00001 /* Sources */,
 				2F0A30012C00000100A00001 /* Frameworks */,
@@ -113,9 +113,9 @@
 			);
 			dependencies = (
 			);
-			name = PasteMVP;
-			productName = PasteMVP;
-			productReference = 2F0A00012C00000100A00001 /* PasteMVP.app */;
+			name = cv;
+			productName = cv;
+			productReference = 2F0A00012C00000100A00001 /* cv.app */;
 			productType = "com.apple.product-type.application";
 		};
 /* End PBXNativeTarget section */
@@ -133,7 +133,7 @@
 					};
 				};
 			};
-			buildConfigurationList = 2F0A90012C00000100A00001 /* Build configuration list for PBXProject "PasteMVP" */;
+			buildConfigurationList = 2F0A90012C00000100A00001 /* Build configuration list for PBXProject "cv" */;
 			compatibilityVersion = "Xcode 14.0";
 			developmentRegion = en;
 			hasScannedForEncodings = 0;
@@ -146,7 +146,7 @@
 			projectDirPath = "";
 			projectRoot = "";
 			targets = (
-				2F0A50012C00000100A00001 /* PasteMVP */,
+				2F0A50012C00000100A00001 /* cv */,
 			);
 		};
 /* End PBXProject section */
@@ -167,7 +167,7 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				2F0A10012C00000100A00001 /* PasteMVPApp.swift in Sources */,
+				2F0A10012C00000100A00001 /* CVApp.swift in Sources */,
 				2F0A10022C00000100A00001 /* AppDelegate.swift in Sources */,
 				2F0A10032C00000100A00001 /* ClipboardItem.swift in Sources */,
 				2F0A10042C00000100A00001 /* ClipboardStore.swift in Sources */,
@@ -303,14 +303,14 @@
 				CODE_SIGN_STYLE = Automatic;
 				COMBINE_HIDPI_IMAGES = YES;
 				GENERATE_INFOPLIST_FILE = NO;
-				INFOPLIST_FILE = PasteMVP/Resources/Info.plist;
+				INFOPLIST_FILE = cv/Resources/Info.plist;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/../Frameworks",
 				);
 				MACOSX_DEPLOYMENT_TARGET = 14.0;
 				MARKETING_VERSION = 0.0.1;
-				PRODUCT_BUNDLE_IDENTIFIER = com.local.PasteMVP;
+				PRODUCT_BUNDLE_IDENTIFIER = com.hellowsy.cv;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				SWIFT_EMIT_LOC_STRINGS = YES;
 				SWIFT_VERSION = 5.0;
@@ -324,14 +324,14 @@
 				CODE_SIGN_STYLE = Automatic;
 				COMBINE_HIDPI_IMAGES = YES;
 				GENERATE_INFOPLIST_FILE = NO;
-				INFOPLIST_FILE = PasteMVP/Resources/Info.plist;
+				INFOPLIST_FILE = cv/Resources/Info.plist;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/../Frameworks",
 				);
 				MACOSX_DEPLOYMENT_TARGET = 14.0;
 				MARKETING_VERSION = 0.0.1;
-				PRODUCT_BUNDLE_IDENTIFIER = com.local.PasteMVP;
+				PRODUCT_BUNDLE_IDENTIFIER = com.hellowsy.cv;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				SWIFT_EMIT_LOC_STRINGS = YES;
 				SWIFT_VERSION = 5.0;
@@ -341,7 +341,7 @@
 /* End XCBuildConfiguration section */
 
 /* Begin XCConfigurationList section */
-		2F0A90012C00000100A00001 /* Build configuration list for PBXProject "PasteMVP" */ = {
+		2F0A90012C00000100A00001 /* Build configuration list for PBXProject "cv" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
 				2F0A80012C00000100A00001 /* Debug */,
@@ -350,7 +350,7 @@
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
 		};
-		2F0A90022C00000100A00001 /* Build configuration list for PBXNativeTarget "PasteMVP" */ = {
+		2F0A90022C00000100A00001 /* Build configuration list for PBXNativeTarget "cv" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
 				2F0A80032C00000100A00001 /* Debug */,
